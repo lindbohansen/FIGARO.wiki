@@ -6,4 +6,6 @@ It is currently under development.
 
 Check back later!
 
+[For Expert Users: how to use the bash scripts for modelling the source](https://github.com/lindbohansen/FIGARO/wiki/For-Regular-Users:-how-to-use-the-R-apps-for-dose-planning-and-for-dose-recording-and-reporting)
+
 [For Regular Users: how to use the R apps for dose planning and for dose recording and reporting](https://github.com/lindbohansen/FIGARO/wiki/For-Regular-Users:-how-to-use-the-R-apps-for-dose-planning-and-for-dose-recording-and-reporting)
