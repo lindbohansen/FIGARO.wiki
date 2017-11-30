@@ -1,4 +1,4 @@
-The R apps for dose planning and for dose recording and reporting are found under FIGARO/figaro-doseplanning and FIGARO/figaro-dosereport. The apps require users to fill out a set of associated .csv files found in the same folders.
+The R apps for dose planning and for dose recording and reporting are found under [FIGARO/figaro-doseplanning](https://github.com/lindbohansen/FIGARO/tree/master/figaro-doseplanning) and [FIGARO/figaro-dosereport](https://github.com/lindbohansen/FIGARO/tree/master/figaro-dosereport). The apps require users to fill out a set of associated .csv files found in the same folders.
 
 ### Stuff you will need to use the apps on Linux systems
 
