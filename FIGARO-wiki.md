@@ -1,0 +1,9 @@
+Welcome to the FIGARO wiki!
+
+This wiki will hold upcoming user documentation and examples.
+
+It is currently under development.
+
+Check back later!
+
+[For Regular Users: how to use the R apps for dose planning and for dose recording and reporting](https://github.com/lindbohansen/FIGARO/wiki/For-Regular-Users:-how-to-use-the-R-apps-for-dose-planning-and-for-dose-recording-and-reporting)
