@@ -86,14 +86,14 @@ cosms,front,0.6
 
 ### nanodot-readings.csv
 
-This file lists, for each utilized combination of nanodot serial number and named rotation, the Reading of the nanoDot before the exposure, the reading after the exposure, and the quantity measured.
+This file lists, for each utilized combination of nanodot serial number and named rotation, the Reading of the nanoDot before the exposure, the reading after the exposure, and the quantity measured (either air kerma or absorbed dose).
 
-**serial,rotation,preExposureReadingmGyperh,postExposureReadingmGyperh,quantity**<br>
-04774J,nano1,0.185,18.906,air kerma rate SHOULD THIS BE AIR KERMA RATER THAN AIR KERMA RATE
+**serial,rotation,preExposureReadingmGy,postExposureReadingmGy,quantity**<br>
+04774J,nano1,0.185,18.906,air kerma
 
 ### absorbed-doserates-on-reference-dates.csv
 
-This file list, for each utilized combination of setup type and position in the field, the exstimated absorbed dose rate to the setup, the relative uncertainty on the estimated absorbed dose rate, and a short description of the type of absorbed dose rate (e.g., to water for the whole setup), along with the reference date for which the dose rate was calculated for.
+This file list, for each utilized combination of setup type and position in the field, the exstimated absorbed dose rate to the setup, the relative uncertainty on the estimated absorbed dose rate, and a short description of the type of absorbed dose rate (e.g., to water for the whole setup), along with the reference date that the dose rate was calculated for.
  
 **type,position,absorbedDoseRatemGyperh,relUnc,absorbedDoseRateToWhat,absorbedDoseRateRefDate**<br>
 cosms,1B,32.92437025201563,0.004249685846270691,water for the whole-setup,2013-02-20T11:00:00Z
