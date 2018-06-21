@@ -2,11 +2,11 @@
 
 The FIGARO dosimetry framework consists of working guidelines and computer software for characterization of absorbed dose rates and accumulated doses to setups or organisms exposed to the field from the FIGARO Cobalt-60 source.
 
-The framework is developed to ensure that gamma exposures at FIGARO are well characterized, that results from exposures are correctly interpreted in terms of absorbed dose rates and accumulated doses, and that sufficient information is available so that exposures can be reproduced later or at other facilities.
+The framework is developed to ensure that gamma exposures at FIGARO are well characterized and that results from exposures are correctly interpreted in terms of absorbed dose rates and accumulated doses. It is also designed to Ensure that sufficient information is available so that exposures can be reproduced later or at other facilities.
 
-The software of the framework includes a Geant4 application for Monte Carlo radiation transport simulations and tools for dose planning, recording and reporting.
+The software of the framework includes a Geant4 application for Monte Carlo radiation transport simulations and tools for dose planning, recording and reporting. The working guidelines are prepared for expert users who provide simulated, calculated or estimated absorbed dose rates and for regular users who conduct exposure experiments and are responsible for record keeping. 
 
-The working guidelines are prepared for expert users who provide simulated, calculated or estimated absorbed dose rates and for regular users who conduct exposure experiments and are responsible for record keeping. 
+You can read more about Cobalt-60 [here](http://www.nucleide.org/DDEP_WG/Nuclides/Co-60_tables.pdf), about definintions of quantities and units for ionizing radiation here [here](https://watermark.silverchair.com/ndr012.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAAbQwggGwBgkqhkiG9w0BBwagggGhMIIBnQIBADCCAZYGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMK7pN31uTUD5YcHywAgEQgIIBZzkviHxS3DIoM1ViwfuZqkie3eY76tpJekhtgsXakmBQt4GnxmaxeYTnTbxLIWtCAjRxcZF0aDuV_oF_bnR4n3CSvM3WfQsChCj9bREcVdsO7KqncMTA2T9fdWiw_3IFJfKBjdQOx-YJ_3ztokuULbPIUtCJnB8efidrgcpue2-kk5JzvjzyhSVY8oPg6NSdKsWWUwjUGIl-cYHC1F47PWcmIz1hYrto8NvmqDOnyYsbYF3jjQeX8P0FYpwI8VhT0i5r8TOKhuoUbLnMLlBP4JFFT6PfjXSxqBPBsX4HmHv3dN3KelzRsVGZTp0LPyJ4Mnufk30klUTZCzyhGihofbQAP6Fh_oP38X2nRQHUOC8-nDK99u0UBZbNSORrrkplRNjdFwkVWleIMVhNasMIIxQEEXEAz2Uy3TY8Lee5vSCXqR1hDtCODdprvQj2AN2AAaDYgJnNJZW0hGFkSK-Rc7bckIi9RRJs), and about uncertainty here [here](https://www.bipm.org/utils/common/documents/jcgm/JCGM_100_2008_E.pdf).
 
 # The FIGARO dosimetry workflow
 
