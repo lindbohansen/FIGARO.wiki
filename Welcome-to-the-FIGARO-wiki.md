@@ -1,10 +1,12 @@
 # The FIGARO dosimetry framework
 
-The FIGARO dosimetry framework consists of working guidelines and computer software for characterization of absorbed dose rates and accumulated doses to setups or organisms.
+The FIGARO dosimetry framework consists of working guidelines and computer software for characterization of absorbed dose rates and accumulated doses to setups or organisms exposed to the field from the FIGARO Cobalt-60 source.
 
 The framework is developed to ensure that gamma exposures at FIGARO are well characterized, that results from exposures are correctly interpreted in terms of absorbed dose rates and accumulated doses, and that sufficient information is available so that exposures can be reproduced later or at other facilities.
 
-The software of the framework includes a Geant4 application for Monte Carlo radiation transport simulations and tools for dose planning, recording and reporting. 
+The software of the framework includes a Geant4 application for Monte Carlo radiation transport simulations and tools for dose planning, recording and reporting.
+
+The working guidelines are prepared for expert users who provide simulated, calculated or estimated absorbed dose rates and for regular users who conduct exposure experiments and are responsible for record keeping. 
 
 # The FIGARO dosimetry workflow
 
