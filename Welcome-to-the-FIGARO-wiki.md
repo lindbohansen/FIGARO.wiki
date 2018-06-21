@@ -16,8 +16,7 @@ As illustrated on the flowchart above, the markdown program that generates a dos
 
 ### project-info.csv
 
-**title,description**
-
+**title,description**<br>
 NKS cosms, This project investigates the response of whole miniature freshwater ecoystems to four levels of dose at FIGARO.
 
 ### project-people.csv
