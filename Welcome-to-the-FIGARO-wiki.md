@@ -30,14 +30,14 @@ Elisabeth Lindbo Hansen, dosimetry consultant, elisabeth.hansen@nrpa.no, 0000 00
 
 ### setup-master.csv
 
-This file has one or more lines for each unqiue setup, listing its id and type. It lists all rotations which a setup participated in, and for each rotation, it gives a unqiue identified for the position that the setup was located at.
+This file has one or more lines for each unqiue setup, listing its id and type. It lists all rotations which a setup participated in, and for each rotation, it gives a unqiue identifier for the position that the setup was located at.
 
 **id,type,rotation,position**<br>
 2,cosms,10.10.,1B
 
 ### setup-types.csv
 
-This file contains a line for each unique type of setup used in an experiment, listing a unqiue identified for its type, along with its width xcm in the direction going outwards from the door, its height ycm in the direction going upwards from the floor, and its length zcm in the direction going outwards from the source towards the backwall. It also list the approximate shape of the setup for use in absorbed dose calculations and the actual shape of the setup, along with a list of the main materials that the setup consisted of.
+This file contains a line for each unique type of setup used in an experiment, listing a unqiue identifier for its type, along with its width xcm in the direction going outwards from the door, its height ycm in the direction going upwards from the floor, and its length zcm in the direction going outwards from the source towards the back wall. It also list the approximate shape of the setup for use in absorbed dose calculations and the actual shape of the setup, along with a list of the main materials that the setup consisted of.
 
 **type,xcm,ycm,zcm,approximateshape,actualshape,materials**<br>
 cosms,20,20,10,box,box,water-plexiglass
@@ -51,36 +51,50 @@ This file list, for each unqiuely named rotation in an exposure experiment, the 
 
 ### setup-positions.csv
 
+This file list, for each uniquely identified position in the field, the distance Xcm from the midpoint of the setup to the central field axis, the distance Ycm from the lowest point on the setup to the floor, and the distance Zcm from the front face of the setup to the source focus. This distance is the distance from the front face of the setup to the outer opening of the source collimator plus 41.7 cm.
+
 **position,Xcm,Ycm,Zcm**<br>
 1B,-10.6,65,196.2
 
 ### nanodot-master.csv
+
+This file lists the serial number of nanodots used for measurements, the type of setup that they were used to verify, a unique name for the exposure/rotation when the nanodot was exposed, a unique identifier for the position in the field it was located at, plus a unique identifier for the point were it was located (over a cross section perpendicular to the central field axis) and a unqiue identifier for the plane were it was located (along the direction of the central field axis).
 
 **serial,type,rotation,position,point,plane**<br>
 04774J,cosms,nano1,1T,center,front
 
 ### nanodot-rotations.csv
 
+This file lists a unique identifier for each nanodot exposure window, along the set of all matched beam open (exposurestart) and beam shut (exposurestop) times belonging to this window, in ISO 8601 UTC format.
+
 **rotation,exposurestart,exposurestop**<br>
 nano1,2016-11-02T11:08:00+01:00,2016-11-02T12:08:00+01:00
 
 ### nanodot-points.csv
+
+This file list all used combinations of setup type and nanodot point on the setup, along with the location xcm of the point relative to the midpoint of the setup in the direction going outwards from the door, and the location ycm of the point in the direction going upwards from the lowest point of the setup.
 
 **type,point,xcm,ycm**<br>
 cosms,center,0,10.3
 
 ### nanodot-planes.csv
 
+This file list all used combinations of setup type and nanodot plane on the setup, along with the location zcm of the plane relative to the front face of the setup in the direction going outwards from the source towards the backwall.
+
 **type,plane,zcm**<br>
 cosms,front,0.6
 
 ### nanodot-readings.csv
 
+This file lists, for each utilized combination of nanodot serial number and named rotation, the Reading of the nanoDot before the exposure, the reading after the exposure, and the quantity measured.
+
 **serial,rotation,preExposureReadingmGyperh,postExposureReadingmGyperh,quantity**<br>
-04774J,nano1,0.185,18.906,air kerma rate
+04774J,nano1,0.185,18.906,air kerma rate SHOULD THIS BE AIR KERMA RATER THAN AIR KERMA RATE
 
 ### absorbed-doserates-on-reference-dates.csv
 
+This file list, for each utilized combination of setup type and position in the field, the exstimated absorbed dose rate to the setup, the relative uncertainty on the estimated absorbed dose rate, and a short description of the type of absorbed dose rate (e.g., to water for the whole setup), along with the reference date for which the dose rate was calculated for.
+ 
 **type,position,absorbedDoseRatemGyperh,relUnc,absorbedDoseRateToWhat,absorbedDoseRateRefDate**<br>
 cosms,1B,32.92437025201563,0.004249685846270691,water for the whole-setup,2013-02-20T11:00:00Z
 
