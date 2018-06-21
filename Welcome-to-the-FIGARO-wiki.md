@@ -10,31 +10,67 @@ The output from the different stages of planning and conducting an exposure expe
 
 ## The FIGARO dose report
 
-As illustrated on the flowchart above, the markdown program that generates a dose report takes as input different .csv files. The required layout and content of these files is described below.
+As illustrated on the flowchart above, the markdown program that generates a dose report takes as input different .csv files. The required layout and content of these files is described below. Their layout follow the principles of tidy data. You can read more about tidy data [here](http://r4ds.had.co.nz/tidy-data.html).
 
 ### ../figaro/ssdl-2013.csv
 
 ### project-info.csv
 
+**title,description**
+NKS cosms, This project investigates the response of whole miniature freshwater ecoystems to four levels of dose at FIGARO.
+
 ### project-people.csv
+
+**name,role,email,telephone**
+Elisabeth Lindbo Hansen, dosimetry consultant, elisabeth.hansen@nrpa.no, 0000 000 00 000
 
 ### setup-master.csv
 
+**id,type,rotation,position**
+2,cosms,10.10.,1B
+
 ### setup-types.csv
+
+**type,xcm,ycm,zcm,approximateshape,actualshape,materials**
+cosms,20,20,10,box,box,water-plexiglass
 
 ### setup-rotations.csv
 
+**rotation,exposurestart,exposurestop**
+10.10.,2016-10-11T18:41:00+02:00,2016-10-12T13:45:00+02:00
+
 ### setup-positions.csv
+
+**position,Xcm,Ycm,Zcm**
+1B,-10.6,65,196.2
 
 ### nanodot-master.csv
 
+**serial,type,rotation,position,point,plane**
+04774J,cosms,nano1,1T,center,front
+
 ### nanodot-rotations.csv
+
+**rotation,exposurestart,exposurestop**
+nano1,2016-11-02T11:08:00+01:00,2016-11-02T12:08:00+01:00
 
 ### nanodot-points.csv
 
+**type,point,xcm,ycm**
+cosms,center,0,10.3
+
 ### nanodot-planes.csv
+
+**type,plane,zcm**
+cosms,front,0.6
 
 ### nanodot-readings.csv
 
+**serial,rotation,preExposureReadingmGyperh,postExposureReadingmGyperh,quantity**
+04774J,nano1,0.185,18.906,air kerma rate
+
 ### absorbed-doserates-on-reference-dates.csv
+
+**type,position,absorbedDoseRatemGyperh,relUnc,absorbedDoseRateToWhat,absorbedDoseRateRefDate**
+cosms,1B,32.92437025201563,0.004249685846270691,water for the whole-setup,2013-02-20T11:00:00Z
 
