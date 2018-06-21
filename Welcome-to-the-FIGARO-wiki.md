@@ -14,7 +14,9 @@ Below you can see the dosimetry workflow for a typical exposure experiment. Avai
 
 During the second stage, an exposure experiment is setup in the FIGARO exposure hall according to the experiment plan. Air kerma rates are measured at these locations to verify the positioning. The exposures are subsequently conducted by regular users, who are responsible for recording each time the beam is opened and shut down. Concurrently, or already during planning, expert users work to determine absored dose rates, to either whole setups or to parts of a setup, at all positions of all setups in the field, at a chosen reference date. Expert users can resort to different methods; they can use actual measurements of absorbed doses, they can do calculations and use lookup tables, or they can do simulations. 
 
-The output from the different stages of planning and conducting an exposure experiment is logged in .csv files. A markdown program reads these files and generates a dose report for the exposure experiment. You can run the markdown program through RStudio, which can be downloaded [here](https://www.rstudio.com/), or through an alternative platform of you choice that supports R and markdown.
+The output from the different stages of planning and conducting an exposure experiment is logged in .csv files. A markdown program reads these files and generates a dose report for the exposure experiment. 
+
+You can run the markdown program through RStudio, which can be downloaded [here](https://www.rstudio.com/), or through an alternative platform of you choice that supports R and markdown.
 
 ![FIGARO dosimetry flowchart](https://github.com/lindbohansen/FIGARO/blob/master/framework_flowchart.png)
 
