@@ -51,7 +51,7 @@ This file list, for each unqiuely named rotation in an exposure experiment, the 
 
 ### setup-positions.csv
 
-This file list, for each uniquely identified position in the field, the distance Xcm from the midpoint of the setup to the central field axis, the distance Ycm from the lowest point on the setup to the floor, and the distance Zcm from the front face of the setup to the source focus. This distance is the distance from the front face of the setup to the outer opening of the source collimator plus 41.7 cm.
+This file list, for each uniquely identified position in the field, the distance Xcm from the central field axis to the midpoint of the setup in the direction going outwards from the door, the distance Ycm from the floor to the lowest point on the setup, and the distance Zcm from the source focus to the front face of the setup. This distance is the distance from the front face of the setup to the outer opening of the source collimator plus 41.7 cm.
 
 **position,Xcm,Ycm,Zcm**<br>
 1B,-10.6,65,196.2
