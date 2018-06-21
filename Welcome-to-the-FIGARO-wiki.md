@@ -1,4 +1,4 @@
-# Welcome to the FIGARO wiki!
+# The FIGARO dosimetry workflow
 
 Below you can see the dosimetry workflow for a typical exposure experiment. Available exposure time windows, target absorbed dose rates and doses, setup sizes and compositions and the required number of replicates at each dose level, all interact during the planning of an exposure experiment. This stage results in a set of planned positions of setups and of planned exposure start and stop dates. An exposure can be split into subexposures, or so called rotations. Each rotation has its own set of planned positions and its own start and stop dates.
 
